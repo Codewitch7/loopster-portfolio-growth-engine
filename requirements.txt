@@ -8,3 +8,8 @@ pydantic
 streamlit
 jinja2
 tenacity
+streamlit
+plotly
+pandas
+requests
+python-dotenv
