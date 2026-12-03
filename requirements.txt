@@ -1,0 +1,10 @@
+requests
+python-dotenv
+exa-py
+openai
+supabase
+pandas
+pydantic
+streamlit
+jinja2
+tenacity
