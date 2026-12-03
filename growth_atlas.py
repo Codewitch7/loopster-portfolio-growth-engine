@@ -119,7 +119,9 @@ def normalize(value):
 
 try:
     data = database()
-except Exception:
+except Exception as e:
+    print("Database error type:", type(e).__name__, flush=True)
+    print("HTTP status:", getattr(getattr(e, "response", None), "status_code", None), flush=True)
     st.error("Unable to connect to the intelligence database.")
     st.stop()
 
